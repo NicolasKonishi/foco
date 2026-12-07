@@ -18,7 +18,7 @@
 
 **Semana 1 (07–13/dez):**
 - [ ] Exercício: terminar o `fizzbuzz-cozinha` (e responder lá no LearnHarness)
-- [ ] Projeto: `git init` no `foco`, `.gitignore` (inclui `.idea/`), repositório no GitHub e primeiro `push`
+- [x] Projeto: `git init` no `foco`, `.gitignore` (inclui `.idea/`), repositório no GitHub e primeiro `push` (07/dez, 3 commits)
 - [ ] Prova: "me testa" de terminal, Git e FizzBuzz (meta 70%)
 - [ ] Trilha: o que é um commit convencional e por que usar (5 linhas em `notas/`)
 - [ ] Retro: linha da semana no placar
@@ -50,7 +50,7 @@
 - Próximos: terminar GitHub (push, pull); Go instalado (1.27.4; há duas cópias: snap e `/usr/local/go`); FizzBuzz em andamento.
 - Depois: Go básico (tipos, valor zero, if/for/switch, múltiplos retornos, erros, slices, maps,
   structs, stdin), exercícios (FizzBuzz, contar palavras, troco) e CLI `foco`.
-- Projeto trocado de Delivery para **Foco** (painel de estudos) em 07/dez. A pasta foi renomeada para `foco` e ainda não é repositório Git; falta o repositório no GitHub com commits pequenos.
+- Projeto trocado de Delivery para **Foco** (painel de estudos) em 07/dez. Repositório: github.com/NicolasKonishi/foco (SSH, branch `main`).
 - Dúvida (LearnHarness): o que o `git push` faz com os ponteiros (respondeu "não sei" no palpite).
 - Dificuldades: sintaxe do `>`/`>>` (palavra após `>` é o arquivo); caminho relativo
   (`cd a/b` entra nas duas); `ls | wc -l` conta nomes de arquivos, não o conteúdo.
